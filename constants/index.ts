@@ -670,14 +670,22 @@ export const eventdetails: EventDetails[] = [
 export const publications: PublicationDetails[] = [
     {
         id: 1,
+        image: "/assets/img/post-9.jpg",
+        date: "Oct 29.2026",
+        title: "Machine learning based prediction of automotive fuel economy",
+        link: "https://doi.org/10.58845/jstt.utt.2026.en.6.5.197-213",
+        description: "This paper compares machine learning algorithms (Random Forest, XGBoost, LightGBM, and CatBoost) to predict automotive fuel economy using vehicle specifications. It identifies CatBoost as the best-performing model and uses SHAP analysis to explain how factors such as vehicle weight, horsepower, engine displacement, and model year influence fuel efficiency."
+    },
+    {
+        id: 2,
         image: "/assets/img/post-8.jpg",
         date: "Aug 20.2026",
         title: "Artificial Intelligence for Rural Development: Transforming Technology into Reality for Rural Welfare",
         link: "https://cirdap.org/wp-content/uploads/2026/08/CIRDAP-CAIES-Handbook-on-AI-for-Rural-Development-Final-20-Aug-2026.pdf",
-        description: "This publication aims to enhance understanding and application within the domains of rural development and artificial intelligence.Although every effort has been made to ensure accuracy, the publisher and authors disclaim any responsibility for errors or omissions"
+        description: "This publication aims to enhance understanding and application within the domains of rural development and artificial intelligence. Although every effort has been made to ensure accuracy, the publisher and authors disclaim any responsibility for errors or omissions"
     },
     {
-        id: 1,
+        id: 3,
         image: "/assets/img/post-7.jpg",
         date: "Jan 02.2025",
         title: "From 'Sexiest Job' to 'Most Responsible Role': The Evolution of Data Scientists",
@@ -686,7 +694,7 @@ export const publications: PublicationDetails[] = [
             "This opinion article explores the evolving responsibilities of data scientists in the current data-driven landscape, in which ethical, privacy, and governance standards have grown considerably in importance.",
     },
     {
-        id: 2,
+        id: 4,
         image: "/assets/img/post-6.jpg",
         date: "May 31.2023",
         title: "Landslide susceptibility prediction using frequency ratio model: a case study of Uttarakhand, Himalaya (Bharat)",
@@ -695,7 +703,7 @@ export const publications: PublicationDetails[] = [
             "The purpose of this study is to develop a landslide susceptibility prediction model by applying the Frequency Ratio (FR) model and remote sensing data sets for the Northern part of Uttarakhand, Bharat.",
     },
     {
-        id: 3,
+        id: 5,
         image: "/assets/img/post-1.jpg",
         date: "August 31.2022",
         title: "Influence of differential arsenic exposure on cellular redox homeostasis of exposed rural women of West Bengal",
@@ -704,7 +712,7 @@ export const publications: PublicationDetails[] = [
             "The metalloid arsenic (As) induces oxidative stress is a well-known fact. However, the extent of variation of oxidative stress according to different exposure levels of As.",
     },
     {
-        id: 4,
+        id: 6,
         image: "/assets/img/post-2.jpg",
         date: "June 13.2022",
         title: "Application of a Novel Hybrid Machine Learning Algorithm in Shallow Landslide Susceptibility Mapping in a Mountainous Area",
@@ -713,7 +721,7 @@ export const publications: PublicationDetails[] = [
             "Landslides can be a major challenge in mountainous areas that are influenced by climate and landscape changes.",
     },
     {
-        id: 5,
+        id: 7,
         image: "/assets/img/post-4.jpg",
         date: "May 25.2022",
         title: "Towards robust smart data-driven soil erodibility index prediction under different scenarios",
@@ -722,7 +730,7 @@ export const publications: PublicationDetails[] = [
             "Soil erosion is a major cause of damage to agricultural lands in many parts of the world and is of particular concern in semiarid parts of Iran. We use five machine learning techniques.",
     },
     {
-        id: 6,
+        id: 8,
         image: "/assets/img/post-3.jpg",
         date: "February 01.2022",
         title: "Predicting sustainable arsenic mitigation using machine learning techniques",
@@ -731,7 +739,7 @@ export const publications: PublicationDetails[] = [
             "This study evaluates state-of-the-art machine learning models in predicting the most sustainable arsenic mitigation preference.",
     },
     {
-        id: 7,
+        id: 9,
         image: "/assets/img/post-5.jpg",
         date: "December 13.2021",
         title: "Evaluating and predicting social behavior of arsenic affected communities: Towards developing arsenic resilient society",
