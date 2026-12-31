@@ -670,7 +670,7 @@ export const eventdetails: EventDetails[] = [
 export const publications: PublicationDetails[] = [
     {
         id: 1,
-        image: "/assets/img/post-10.jpg",
+        image: "/assets/img/post-9.jpg",
         date: "Oct 29.2026",
         title: "Machine learning based prediction of automotive fuel economy",
         link: "https://doi.org/10.58845/jstt.utt.2026.en.6.5.197-213",
