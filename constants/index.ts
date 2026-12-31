@@ -674,7 +674,7 @@ export const publications: PublicationDetails[] = [
         date: "Oct 29.2026",
         title: "Machine learning based prediction of automotive fuel economy",
         link: "https://doi.org/10.58845/jstt.utt.2026.en.6.5.197-213",
-        description: "This paper compares machine learning algorithms (Random Forest, XGBoost, LightGBM, and CatBoost) to predict automotive fuel economy using vehicle specifications. It identifies CatBoost as the best-performing model and uses SHAP analysis to explain how factors such as vehicle weight, horsepower, engine displacement, and model year influence fuel efficiency."
+        description: "This paper evaluates machine learning models for predicting automotive fuel economy, identifying CatBoost as the best performer and key vehicle attributes influencing fuel efficiency."
     },
     {
         id: 2,
