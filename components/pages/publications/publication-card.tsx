@@ -14,7 +14,7 @@ interface Props {
 
 const PublicationCard = ({ image, date, title, link, description }: Props) => (
     <div className="relative w-full overflow-hidden p-[2%] transition-shadow duration-300">
-        <Link href={link}>
+        <Link href={link} target="_blank" rel="noopener noreferrer">
             <Image src={image} width={500} height={500} alt={title} />
         </Link>
         <Link
@@ -26,7 +26,7 @@ const PublicationCard = ({ image, date, title, link, description }: Props) => (
             <h4 className="mb-4 flex items-center gap-1 text-base text-neutral-300">
                 <WiTime5 /> {date}
             </h4>
-            <Link href={link}>
+            <Link href={link} target="_blank" rel="noopener noreferrer">
                 <h3 className="text-2xl leading-8 font-semibold">{title}</h3>
             </Link>
             <p
